@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geodist-lab"
+version = "0.1.0"
+description = "Exact small-case laboratory for geometric-progression distance sets and the rank-one Lenstra constant (arXiv:2612.30182)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["geodist_lab"]
